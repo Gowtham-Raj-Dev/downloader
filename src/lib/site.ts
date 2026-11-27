@@ -28,6 +28,9 @@ export const CODELOVE_NETWORK = [
   { name: 'Free AI Video Maker', href: 'https://videomaker.codelove.in' },
   { name: 'Free YouTube Automation', href: 'https://utubeflow.codelove.in' },
   { name: 'Free Java Games', href: 'https://javaplay.codelove.in' },
+  { name: 'VOLTARC Arcade', href: 'https://voltarc.codelove.in' },
+  { name: 'Satisfying Video Maker', href: 'https://satisfying-video-maker.codelove.in' },
+  { name: 'ILoveConvert', href: 'https://iloveconvert.codelove.in' },
   { name: 'Webly (Analytics & SEO)', href: 'https://webly.codelove.in' },
 ];
 
