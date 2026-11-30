@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import RouteScrollReset from "@/components/RouteScrollReset";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
 import { CODELOVE_NETWORK, CREATOR_NAME, CREATOR_URL, MAIN_SITE_URL, OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -154,6 +155,7 @@ export default function RootLayout({
             `,
           }}
         />
+        <RouteScrollReset />
         {children}
       </body>
     </html>

@@ -15,6 +15,7 @@ const PAGES: { path: string; lastModified: string }[] = [
   { path: '/pinterest/video', lastModified: '2026-11-19' },
   { path: '/pinterest/image', lastModified: '2026-11-19' },
   { path: '/about', lastModified: '2026-10-25' },
+  { path: '/community', lastModified: '2026-11-30' },
   { path: '/contact', lastModified: '2026-10-25' },
   { path: '/privacy', lastModified: '2026-10-25' },
   { path: '/terms', lastModified: '2026-10-25' },
