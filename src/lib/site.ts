@@ -33,6 +33,7 @@ export const CODELOVE_NETWORK = [
   { name: 'ILoveConvert', href: 'https://iloveconvert.codelove.in' },
   { name: 'Webly – Website Tools', href: 'https://webly.codelove.in' },
   { name: 'Minisites – Small Website', href: 'https://minisites.codelove.in' },
+  { name: 'Noise Remover', href: 'https://noiseremover.codelove.in' },
 ];
 
 // Related guides on the main CodeLove site, linked from the footer.
