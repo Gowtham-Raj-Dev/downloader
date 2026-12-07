@@ -34,6 +34,8 @@ export const CODELOVE_NETWORK = [
   { name: 'Webly – Website Tools', href: 'https://webly.codelove.in' },
   { name: 'Minisites – Small Website', href: 'https://minisites.codelove.in' },
   { name: 'Noise Remover', href: 'https://noiseremover.codelove.in' },
+  { name: 'Audio to Text', href: 'https://audiototext.codelove.in' },
+  { name: 'Audio Translator', href: 'https://audiotranslator.codelove.in' },
 ];
 
 // Related guides on the main CodeLove site, linked from the footer.
