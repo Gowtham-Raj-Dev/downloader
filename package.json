@@ -21,7 +21,7 @@
     "jszip": "^3.10.1",
     "lucide-react": "^1.17.0",
     "moov-faststart": "^1.0.4",
-    "next": "15.5.19",
+    "next": "15.5.29",
     "razorpay": "^2.9.6",
     "react": "19.1.0",
     "react-dom": "19.1.0",
@@ -34,7 +34,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.5.19",
+    "eslint-config-next": "15.5.29",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
