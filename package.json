@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@jerrycoder/instagram-api": "^2.5.9",
-    "@sasmeee/igdl": "^0.0.1-security",
     "axios": "^1.18.0",
     "btch-downloader": "^6.0.37",
     "clsx": "^2.1.1",
