@@ -219,3 +219,13 @@ body {
   color: transparent;
   animation: shiny-text 4s linear infinite;
 }
+
+/* AdMaven banner slots (components/AdBanner.tsx): fixed height so the page never jumps when an ad loads. */
+.ad-slot {
+  height: var(--ad-mh);
+}
+@media (min-width: 768px) {
+  .ad-slot {
+    height: var(--ad-h);
+  }
+}

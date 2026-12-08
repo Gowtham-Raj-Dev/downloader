@@ -7,6 +7,7 @@ import {
   Calendar, Filter, ArrowUpDown, ChevronDown, Loader2 
 } from 'lucide-react';
 import { VideoItem } from '../data/mockProfiles';
+import AdBanner from '@/components/AdBanner';
 
 interface VideoGalleryProps {
   videos: VideoItem[];
@@ -485,6 +486,8 @@ export default function VideoGallery({ videos, onPreview, hideFilters = false }:
           )}
         </div>
       )}
+
+      <AdBanner slot="results" className="mt-10" />
     </div>
   );
 }
