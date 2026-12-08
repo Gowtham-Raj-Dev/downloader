@@ -155,8 +155,17 @@ export default function RootLayout({
             `,
           }}
         />
-        {/* AdMaven: banner slots only (components/AdBanner.tsx, codes in lib/admaven.ts). The Popunder + Floater
-            script (zone 1738974) is NOT used: it opened new tabs on clicks and floated over the header. */}
+        {/* AdMaven Popunder + Floater (account 907803, zone 1738974 = downloader only; models has its own code).
+            lazyOnload: loads after the page has fully loaded, so it never slows the first paint or the paste box.
+            Whether the ad tab stays behind is decided by AdMaven's script and the browser, not by this site.
+            Banner slots: components/AdBanner.tsx, codes in lib/admaven.ts.
+            Never put this on codelove.in (AdSense review) and never swap the zone with models. */}
+        <Script
+          id="admaven"
+          strategy="lazyOnload"
+          data-cfasync="false"
+          src="https://d7oc8z3lu6svo.cloudfront.net/?lzcod=1738974"
+        />
         <RouteScrollReset />
         {children}
       </body>
