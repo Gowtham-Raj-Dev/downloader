@@ -155,6 +155,16 @@ export default function RootLayout({
             `,
           }}
         />
+        {/* AdMaven (account 907803, zone 1738974 = downloader only; models has its own code). Popunder + Floater.
+            lazyOnload: loads only after the page has fully loaded and the browser is idle, so it never slows the
+            first paint or the paste/download flow. Popunder frequency is capped in the AdMaven dashboard.
+            Never put this on codelove.in (AdSense review) and never swap the zone with models. */}
+        <Script
+          id="admaven"
+          strategy="lazyOnload"
+          data-cfasync="false"
+          src="https://d7oc8z3lu6svo.cloudfront.net/?lzcod=1738974"
+        />
         <RouteScrollReset />
         {children}
       </body>

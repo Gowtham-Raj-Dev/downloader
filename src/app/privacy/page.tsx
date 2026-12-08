@@ -40,13 +40,13 @@ export default function PrivacyPolicyPage() {
 
       <InfoSection heading="4. Advertising">
         <p>
-          We use, or may use, Google AdSense to show ads on this site. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the Internet.
+          This site shows ads from Ad-Maven, a third-party ad network, to keep the downloader free. Ads load only after the page has finished loading. Ad-Maven and its partners may use cookies and similar technologies to show ads and measure them, based on your visits to this site and other sites. Ad-Maven&apos;s own privacy policy is on{' '}
+          <InfoLink href="https://ad-maven.com">ad-maven.com</InfoLink>.
         </p>
         <p>
-          You can opt out of personalised advertising in{' '}
-          <InfoLink href="https://adssettings.google.com">Google Ads Settings</InfoLink>, and you can opt out of other vendors&apos; use of cookies for personalised advertising at{' '}
-          <InfoLink href="https://www.aboutads.info">www.aboutads.info</InfoLink>. To learn how Google uses information from sites that use its services, see{' '}
-          <InfoLink href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</InfoLink>.
+          You can opt out of many vendors&apos; use of cookies for personalised advertising at{' '}
+          <InfoLink href="https://www.aboutads.info">www.aboutads.info</InfoLink> and{' '}
+          <InfoLink href="https://www.youronlinechoices.eu">www.youronlinechoices.eu</InfoLink>, or block third-party cookies in your browser settings.
         </p>
       </InfoSection>
 
