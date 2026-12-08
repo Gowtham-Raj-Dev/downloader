@@ -60,10 +60,6 @@ export default function Footer() {
               Not affiliated with Instagram, Meta or Pinterest. We do not host or store any media; all files belong to their
               owners. Only download content you have the right to use.
             </p>
-            <p className="mt-3 text-xs leading-relaxed text-neutral-400 dark:text-zinc-500">
-              Ads are on: this site shows ads to stay free. See our{' '}
-              <Link href="/privacy" className="underline hover:text-instagram-pink">Privacy Policy</Link>.
-            </p>
           </div>
 
           {COLUMNS.map((col) => (
@@ -121,6 +117,14 @@ export default function Footer() {
             <p className="mt-4 text-sm leading-relaxed text-neutral-500 dark:text-zinc-400">
               CodeLove makes free web tools, apps and games for creators, students and developers — simple to use, no
               hidden fees.
+            </p>
+            {/* Ads indicator only: there is no way to switch ads off on this site. */}
+            <p
+              className="mt-4 inline-flex items-center gap-2 rounded-full border border-neutral-200 dark:border-zinc-800 px-3 py-1 text-xs font-semibold text-neutral-600 dark:text-zinc-300"
+              title="This site shows ads to stay free"
+            >
+              <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-500" />
+              Ads on
             </p>
           </div>
         </div>
