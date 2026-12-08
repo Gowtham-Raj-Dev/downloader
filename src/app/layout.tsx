@@ -155,25 +155,33 @@ export default function RootLayout({
             `,
           }}
         />
-        {/* AdMaven Popunder + Floater (account 907803, zone 1738974 = downloader only; models has its own code).
-            lazyOnload: loads after the page has fully loaded, so it never slows the first paint or the paste box.
-            Whether the ad tab stays behind is decided by AdMaven's script and the browser, not by this site.
+        {/* AdMaven (account 907803). Every zone below belongs to downloader only: models has its own zones. All four are
+            lazyOnload: they load after the page has fully loaded, so they never slow the first paint or the paste box.
+            Whether a pop tab stays behind is decided by AdMaven's script and the browser, not by this site.
             Banner slots: components/AdBanner.tsx, codes in lib/admaven.ts.
-            Never put this on codelove.in (AdSense review) and never swap the zone with models. */}
+            Never put AdMaven on codelove.in (AdSense review). */}
+        {/* Pop (zone 1738974): opens an ad tab on a click. */}
         <Script
           id="admaven"
           strategy="lazyOnload"
           data-cfasync="false"
-          src="https://d7oc8z3lu6svo.cloudfront.net/?lzcod=1738974"
+          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738974"
         />
-        {/* AdMaven Interstitial (zone 1739101 = downloader only; models uses 1739100): a centred ad for 5 seconds. lazyOnload too. */}
+        {/* In-page push (zone 1738975): notification-style boxes in a corner of the page. */}
+        <Script
+          id="admaven-inpage-push"
+          strategy="lazyOnload"
+          data-cfasync="false"
+          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738975"
+        />
+        {/* Interstitial (zone 1739101; models uses 1739100): a centred ad for 5 seconds. */}
         <Script
           id="admaven-interstitial"
           strategy="lazyOnload"
           data-cfasync="false"
           src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739101"
         />
-        {/* AdMaven LightBox (zone 1739102 = downloader only): a closable ad over 75% of the screen. lazyOnload too. */}
+        {/* LightBox (zone 1739102): a closable ad over 75% of the screen. */}
         <Script
           id="admaven-lightbox"
           strategy="lazyOnload"
