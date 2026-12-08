@@ -158,7 +158,6 @@ export default function RootLayout({
         {/* AdMaven (account 907803). Every zone below belongs to downloader only: models has its own zones. All four are
             lazyOnload: they load after the page has fully loaded, so they never slow the first paint or the paste box.
             Whether a pop tab stays behind is decided by AdMaven's script and the browser, not by this site.
-            Banner slots: components/AdBanner.tsx, codes in lib/admaven.ts.
             Never put AdMaven on codelove.in (AdSense review). */}
         {/* Pop (zone 1738974): opens an ad tab on a click. */}
         <Script

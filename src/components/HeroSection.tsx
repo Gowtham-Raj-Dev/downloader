@@ -6,7 +6,6 @@ import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { Clipboard, ArrowRight, Sparkles, Link as LinkIcon, Plus, Trash2, Lock } from 'lucide-react';
 import { useState as useReactState } from 'react';
-import AdBanner from '@/components/AdBanner';
 
 
 interface HeroSectionProps {
@@ -275,8 +274,6 @@ export default function HeroSection({ onFetch, isLoading, error, isPremiumFeatur
           <span>Supports public posts, {isPinterestImage ? 'images, and pins' : 'reels, and video links'}.</span>
         </div>
       </motion.div>
-
-      <AdBanner slot="top" className="mt-8" />
     </div>
   );
 }

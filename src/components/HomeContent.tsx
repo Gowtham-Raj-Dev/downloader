@@ -6,7 +6,6 @@ import {
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HomePasteBox from '@/components/HomePasteBox';
-import AdBanner from '@/components/AdBanner';
 import { SITE_URL } from '@/lib/site';
 
 // One list drives both the visible FAQ and its FAQPage schema, so the two cannot drift apart.
@@ -202,8 +201,6 @@ export default function HomeContent() {
           </div>
         </section>
 
-        <AdBanner slot="top" className="px-4 -mt-6 mb-16" />
-
         <div className="max-w-6xl mx-auto px-4 md:px-6 space-y-24 md:space-y-32">
           {/* What you can download */}
           <section id="what-you-can-download" className="scroll-mt-24">
@@ -308,8 +305,6 @@ export default function HomeContent() {
             </div>
           </section>
 
-          <AdBanner slot="middle" />
-
           {/* Long-form guide */}
           <section id="guide" className="scroll-mt-24 grid gap-12 lg:grid-cols-[1fr_320px]">
             <article className="max-w-none space-y-10 text-neutral-600 dark:text-zinc-400 leading-relaxed">
@@ -384,8 +379,6 @@ export default function HomeContent() {
               </div>
             </aside>
           </section>
-
-          <AdBanner slot="middle" />
 
           {/* FAQ */}
           <section id="faq" className="scroll-mt-24 max-w-3xl mx-auto">

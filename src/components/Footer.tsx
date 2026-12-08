@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { Download } from 'lucide-react';
 import HeartButton from '@/components/HeartButton';
-import AdBanner from '@/components/AdBanner';
 import { ContactLinks } from '@/components/ContactLinks';
 import { CODELOVE_GUIDES, CODELOVE_NETWORK } from '@/lib/site';
 
@@ -42,8 +41,6 @@ const linkClass = 'text-sm text-neutral-500 dark:text-zinc-400 hover:text-instag
 
 export default function Footer() {
   return (
-    <>
-    <AdBanner slot="bottom" className="mt-16 px-4" />
     <footer className="w-full mt-16 border-t border-neutral-200/70 dark:border-zinc-800/70 bg-white/60 dark:bg-zinc-950/60">
       <div className="max-w-6xl mx-auto px-4 md:px-6 py-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
@@ -141,6 +138,5 @@ export default function Footer() {
         </div>
       </div>
     </footer>
-    </>
   );
 }
