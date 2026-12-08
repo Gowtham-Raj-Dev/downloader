@@ -166,13 +166,6 @@ export default function RootLayout({
           data-cfasync="false"
           src="https://d7oc8z3lu6svo.cloudfront.net/?lzcod=1738974"
         />
-        {/* AdMaven Interstitial (zone 1739100, downloader): a centred ad for 5 seconds. Also lazyOnload. */}
-        <Script
-          id="admaven-interstitial"
-          strategy="lazyOnload"
-          data-cfasync="false"
-          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739100"
-        />
         <RouteScrollReset />
         {children}
       </body>
