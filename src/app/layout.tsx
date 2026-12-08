@@ -173,6 +173,13 @@ export default function RootLayout({
           data-cfasync="false"
           src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739101"
         />
+        {/* AdMaven LightBox (zone 1739102 = downloader only): a closable ad over 75% of the screen. lazyOnload too. */}
+        <Script
+          id="admaven-lightbox"
+          strategy="lazyOnload"
+          data-cfasync="false"
+          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739102"
+        />
         <RouteScrollReset />
         {children}
       </body>
