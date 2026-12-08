@@ -60,6 +60,10 @@ export default function Footer() {
               Not affiliated with Instagram, Meta or Pinterest. We do not host or store any media; all files belong to their
               owners. Only download content you have the right to use.
             </p>
+            <p className="mt-3 text-xs leading-relaxed text-neutral-400 dark:text-zinc-500">
+              Ads are on: this site shows ads to stay free. See our{' '}
+              <Link href="/privacy" className="underline hover:text-instagram-pink">Privacy Policy</Link>.
+            </p>
           </div>
 
           {COLUMNS.map((col) => (
