@@ -40,8 +40,8 @@ export const CODELOVE_NETWORK = [
 
 // Related guides on the main CodeLove site, linked from the footer.
 export const CODELOVE_GUIDES = [
-  { name: 'Complete Instagram downloader guide', href: 'https://codelove.in/learn/guide/complete-instagram-downloader-guide' },
-  { name: 'How to download Pinterest videos and images', href: 'https://codelove.in/learn/guide/how-to-download-pinterest-videos-and-images' },
+  { name: 'How to convert a video to GIF', href: 'https://codelove.in/learn/guide/how-to-convert-video-to-gif' },
+  { name: 'How to compress, crop and resize images', href: 'https://codelove.in/learn/guide/how-to-compress-crop-and-resize-images' },
   { name: 'MP4 vs WebM vs MOV: video formats explained', href: 'https://codelove.in/learn/guide/best-video-formats-explained' },
   { name: 'How to extract audio from a video as MP3', href: 'https://codelove.in/learn/guide/how-to-extract-audio-from-video-as-mp3' },
 ];
