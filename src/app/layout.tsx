@@ -3,7 +3,7 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import RouteScrollReset from "@/components/RouteScrollReset";
-import { ADSENSE_CLIENT } from "@/lib/adsense";
+import { ADMAVEN_ENABLED, ADSENSE_CLIENT } from "@/lib/adsense";
 import { CODELOVE_NETWORK, CREATOR_NAME, CREATOR_URL, MAIN_SITE_URL, OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // Self-hosted at build time: no render-blocking request to fonts.googleapis.com before the first paint.
@@ -159,34 +159,38 @@ export default function RootLayout({
             lazyOnload: they load after the page has fully loaded, so they never slow the first paint or the paste box.
             Whether a pop tab stays behind is decided by AdMaven's script and the browser, not by this site.
             Never put AdMaven on codelove.in (AdSense review). */}
-        {/* Pop (zone 1738974): opens an ad tab on a click. */}
-        <Script
-          id="admaven"
-          strategy="lazyOnload"
-          data-cfasync="false"
-          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738974"
-        />
-        {/* In-page push (zone 1738975): notification-style boxes in a corner of the page. */}
-        <Script
-          id="admaven-inpage-push"
-          strategy="lazyOnload"
-          data-cfasync="false"
-          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738975"
-        />
-        {/* Interstitial (zone 1739101; models uses 1739100): a centred ad for 5 seconds. */}
-        <Script
-          id="admaven-interstitial"
-          strategy="lazyOnload"
-          data-cfasync="false"
-          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739101"
-        />
-        {/* LightBox (zone 1739102): a closable ad over 75% of the screen. */}
-        <Script
-          id="admaven-lightbox"
-          strategy="lazyOnload"
-          data-cfasync="false"
-          src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739102"
-        />
+        {ADMAVEN_ENABLED ? (
+          <>
+            {/* Pop (zone 1738974): opens an ad tab on a click. */}
+            <Script
+              id="admaven"
+              strategy="lazyOnload"
+              data-cfasync="false"
+              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738974"
+            />
+            {/* In-page push (zone 1738975): notification-style boxes in a corner of the page. */}
+            <Script
+              id="admaven-inpage-push"
+              strategy="lazyOnload"
+              data-cfasync="false"
+              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738975"
+            />
+            {/* Interstitial (zone 1739101; models uses 1739100): a centred ad for 5 seconds. */}
+            <Script
+              id="admaven-interstitial"
+              strategy="lazyOnload"
+              data-cfasync="false"
+              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739101"
+            />
+            {/* LightBox (zone 1739102): a closable ad over 75% of the screen. */}
+            <Script
+              id="admaven-lightbox"
+              strategy="lazyOnload"
+              data-cfasync="false"
+              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739102"
+            />
+          </>
+        ) : null}
         <RouteScrollReset />
         {children}
       </body>
