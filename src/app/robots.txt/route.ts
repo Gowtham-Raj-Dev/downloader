@@ -2,9 +2,11 @@ import { SITE_URL } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
-// Search and AI crawlers we explicitly welcome. Everyone gets the same rules.
 const CRAWLERS = [
   '*',
+  'Googlebot',
+  'Bingbot',
+  'Applebot',
   'GPTBot',
   'OAI-SearchBot',
   'ChatGPT-User',
@@ -12,15 +14,20 @@ const CRAWLERS = [
   'Claude-SearchBot',
   'Claude-User',
   'PerplexityBot',
+  'Perplexity-User',
   'Google-Extended',
-  'Bingbot',
+  'Applebot-Extended',
+  'meta-externalagent',
+  'Amazonbot',
+  'DuckAssistBot',
+  'MistralAI-User',
+  'CCBot',
 ];
 
-// Plain route handler instead of robots.ts so the file can carry a comment.
 export function GET() {
   const rules = CRAWLERS.map((agent) => `User-agent: ${agent}\nAllow: /\nDisallow: /api/`).join('\n\n');
   const body = [
-    '# Insta Downloader is updated often. All pages are open to crawl; only /api/ is off limits.',
+    '# Insta Downloader is updated often. All pages are open to crawl (/llms.txt for AI assistants); only /api/ is off limits.',
     '',
     rules,
     '',
