@@ -134,6 +134,14 @@ export default function RootLayout({
         {/* CodeLove Analytics (admin.codelove.in). async, not defer: React treats <script async src> as a resource and
             skips it during hydration; a defer script gets compared with the script AdSense inserts into <head>. */}
         <script async src="https://admin.codelove.in/t.js" />
+        {/* AdMaven Floater (zone 1738975): placed in <head> per AdMaven instructions. */}
+        {ADMAVEN_ENABLED ? (
+          <script
+            async
+            data-cfasync="false"
+            src="//d7oc8z3lu6svo.cloudfront.net/?lzcod=1738975"
+          />
+        ) : null}
       </head>
       <body
         className="antialiased min-h-screen text-neutral-900 dark:text-neutral-50 bg-neutral-50 dark:bg-black transition-colors duration-300"
@@ -167,13 +175,6 @@ export default function RootLayout({
               strategy="lazyOnload"
               data-cfasync="false"
               src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738974"
-            />
-            {/* In-page push (zone 1738975): notification-style boxes in a corner of the page. */}
-            <Script
-              id="admaven-inpage-push"
-              strategy="lazyOnload"
-              data-cfasync="false"
-              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738975"
             />
             {/* Interstitial (zone 1739101; models uses 1739100): a centred ad for 5 seconds. */}
             <Script
