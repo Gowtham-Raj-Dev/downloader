@@ -3,7 +3,8 @@ import { Inter } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import RouteScrollReset from "@/components/RouteScrollReset";
-import { ADMAVEN_ENABLED, ADSENSE_CLIENT } from "@/lib/adsense";
+import { ADSENSE_CLIENT } from "@/lib/adsense";
+import { ADMAVEN_SCRIPT } from "@/lib/admaven";
 import { CODELOVE_NETWORK, CREATOR_NAME, CREATOR_URL, MAIN_SITE_URL, OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // Self-hosted at build time: no render-blocking request to fonts.googleapis.com before the first paint.
@@ -134,14 +135,9 @@ export default function RootLayout({
         {/* CodeLove Analytics (admin.codelove.in). async, not defer: React treats <script async src> as a resource and
             skips it during hydration; a defer script gets compared with the script AdSense inserts into <head>. */}
         <script async src="https://admin.codelove.in/t.js" />
-        {/* AdMaven Floater (zone 1738975): placed in <head> per AdMaven instructions. */}
-        {ADMAVEN_ENABLED ? (
-          <script
-            async
-            data-cfasync="false"
-            src="//d7oc8z3lu6svo.cloudfront.net/?lzcod=1738975"
-          />
-        ) : null}
+        {/* AdMaven (account 907803), downloader zones only: Pop, In-page push, Interstitial, LightBox. Defaults in
+            src/lib/admaven.ts (ADMAVEN_ENABLED in src/lib/adsense.ts), switched from the admin. Never on codelove.in. */}
+        <script suppressHydrationWarning dangerouslySetInnerHTML={{ __html: ADMAVEN_SCRIPT }} />
       </head>
       <body
         className="antialiased min-h-screen text-neutral-900 dark:text-neutral-50 bg-neutral-50 dark:bg-black transition-colors duration-300"
@@ -163,35 +159,6 @@ export default function RootLayout({
             `,
           }}
         />
-        {/* AdMaven (account 907803). Every zone below belongs to downloader only: models has its own zones. All four are
-            lazyOnload: they load after the page has fully loaded, so they never slow the first paint or the paste box.
-            Whether a pop tab stays behind is decided by AdMaven's script and the browser, not by this site.
-            Never put AdMaven on codelove.in (AdSense review). */}
-        {ADMAVEN_ENABLED ? (
-          <>
-            {/* Pop (zone 1738974): opens an ad tab on a click. */}
-            <Script
-              id="admaven"
-              strategy="lazyOnload"
-              data-cfasync="false"
-              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1738974"
-            />
-            {/* Interstitial (zone 1739101; models uses 1739100): a centred ad for 5 seconds. */}
-            <Script
-              id="admaven-interstitial"
-              strategy="lazyOnload"
-              data-cfasync="false"
-              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739101"
-            />
-            {/* LightBox (zone 1739102): a closable ad over 75% of the screen. */}
-            <Script
-              id="admaven-lightbox"
-              strategy="lazyOnload"
-              data-cfasync="false"
-              src="https://dcbbwymp1bhlf.cloudfront.net/?wbbcd=1739102"
-            />
-          </>
-        ) : null}
         <RouteScrollReset />
         {children}
       </body>
