@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import ContactPanel from '@/components/ContactPanel';
 import InfoPage, { InfoLink, InfoSection } from '@/components/InfoPage';
 import { CONTACT_EMAIL, pageMetadata } from '@/lib/site';
 
@@ -11,12 +12,15 @@ export const metadata: Metadata = pageMetadata({
 export default function ContactPage() {
   return (
     <InfoPage title="Contact Us">
-      <InfoSection heading="Email">
-        <p>
-          The best way to reach us is by email at{' '}
-          <InfoLink href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</InfoLink>.
-        </p>
-      </InfoSection>
+      <div style={{ color: 'var(--foreground)' }}>
+        <ContactPanel
+          site="downloader.codelove.in"
+          email={CONTACT_EMAIL}
+          accent="#e1306c"
+          accentInk="#ffffff"
+          bugHint="Paste the link you tried, and tell us your device, browser and the error message."
+        />
+      </div>
 
       <InfoSection heading="Reporting a Problem">
         <p>
@@ -34,7 +38,7 @@ export default function ContactPage() {
 
       <InfoSection heading="Copyright Concerns">
         <p>
-          If you own content and believe this service is being used to infringe your rights, email us at the address above with the details and we will look into it. See our{' '}
+          If you own content and believe this service is being used to infringe your rights, send us the details with the form or by email and we will look into it. See our{' '}
           <InfoLink href="/terms">Terms &amp; Conditions</InfoLink> for more.
         </p>
       </InfoSection>

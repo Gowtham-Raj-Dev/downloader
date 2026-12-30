@@ -29,7 +29,6 @@ const COLUMNS = [
     title: 'Company',
     links: [
       { label: 'About', href: '/about' },
-      { label: 'Community', href: '/community' },
       { label: 'Contact', href: '/contact' },
       { label: 'Privacy Policy', href: '/privacy' },
       { label: 'Terms & Conditions', href: '/terms' },
@@ -44,7 +43,7 @@ export default function Footer() {
   return (
     <footer className="w-full mt-16 border-t border-neutral-200/70 dark:border-zinc-800/70 bg-white/60 dark:bg-zinc-950/60">
       <div className="max-w-6xl mx-auto px-4 md:px-6 py-14">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_repeat(4,1fr)]">
           {/* Brand */}
           <div className="sm:col-span-2 lg:col-span-1 max-w-sm">
             <Link href="/" className="inline-flex items-center gap-2.5">
@@ -77,11 +76,23 @@ export default function Footer() {
               </ul>
             </nav>
           ))}
+          <nav aria-label="Guides">
+            <h2 className={heading}>Guides</h2>
+            <ul className="mt-4 space-y-2.5">
+              {CODELOVE_GUIDES.map((guide) => (
+                <li key={guide.href}>
+                  <a href={guide.href} className={linkClass}>
+                    {guide.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
 
-        {/* CodeLove network + guides */}
+        {/* CodeLove network */}
         <div className="mt-12 grid gap-10 border-t border-neutral-200/70 dark:border-zinc-800/70 pt-8 lg:grid-cols-[1fr_auto] lg:items-start">
-          <div className="grid gap-8">
+          <div>
             <nav aria-label="CodeLove network">
               <h2 className={heading}>CodeLove network</h2>
               <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2.5 sm:grid-cols-3 lg:grid-cols-4">
@@ -89,18 +100,6 @@ export default function Footer() {
                   <li key={site.href}>
                     <a href={site.href} className={linkClass}>
                       {site.name}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-            <nav aria-label="Guides">
-              <h2 className={heading}>Guides</h2>
-              <ul className="mt-4 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
-                {CODELOVE_GUIDES.map((guide) => (
-                  <li key={guide.href}>
-                    <a href={guide.href} className={linkClass}>
-                      {guide.name}
                     </a>
                   </li>
                 ))}

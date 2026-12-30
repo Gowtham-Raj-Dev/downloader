@@ -21,8 +21,8 @@ const PINTEREST_TOOLS = [
 const NAV = [
   { label: 'How it works', href: '/#how-it-works' },
   { label: 'FAQ', href: '/#faq' },
-  { label: 'Community', href: '/community' },
   { label: 'About', href: '/about' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export default function Header() {

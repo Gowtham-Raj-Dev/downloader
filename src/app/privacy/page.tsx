@@ -10,7 +10,7 @@ export const metadata: Metadata = pageMetadata({
 
 export default function PrivacyPolicyPage() {
   return (
-    <InfoPage title="Privacy Policy" lastUpdated="October 10, 2026">
+    <InfoPage title="Privacy Policy" lastUpdated="December 30, 2026">
       <InfoSection heading="1. Overview">
         <p>
           Insta Downloader (downloader.codelove.in) is a free tool for saving publicly available Instagram and Pinterest media. This policy explains what information is processed when you use it. You can use every tool on this site without creating an account.
@@ -29,6 +29,9 @@ export default function PrivacyPolicyPage() {
         </p>
         <p>
           <strong className="text-neutral-800 dark:text-neutral-200">Analytics.</strong> We use Google Analytics to understand how the site is used (for example which pages are visited and from which country). Google Analytics sets cookies and collects usage data in aggregated form.
+        </p>
+        <p>
+          <strong className="text-neutral-800 dark:text-neutral-200">Contact messages.</strong> If you send a message from the contact page, we store your name, email address and message in Google Firebase so we can read it and reply. We use it only for that. To have a message deleted, email us.
         </p>
       </InfoSection>
 
